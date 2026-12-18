@@ -2,129 +2,73 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rhileaseme — Software, Leased. Never Sold.</title>
-<meta name="description" content="Rhileaseme lease catalog: Halo, Sovereign Engine, Marina Calculator, Meta Ads Dashboard, Code Vault, Payment Pipeline, Project Shadow. Working software, leased monthly.">
-<style>
-  :root{
-    --bg:#0d1117; --panel:#161b22; --panel2:#1c2330; --line:#2a3342;
-    --text:#e8edf4; --muted:#9aa7b8; --accent:#f0b429; --accent2:#38b6a5;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  body{background:var(--bg); color:var(--text); font-family:Georgia,'Times New Roman',serif; line-height:1.6;}
-  .wrap{max-width:960px; margin:0 auto; padding:0 20px 64px;}
-  header{padding:64px 0 8px; text-align:center;}
-  .mark{font-size:15px; letter-spacing:.35em; text-transform:uppercase; color:var(--accent2); font-family:Verdana,sans-serif;}
-  h1{font-size:52px; font-weight:normal; margin:10px 0 6px;}
-  .tagline{font-size:22px; font-style:italic; color:var(--accent);}
-  .sub{max-width:640px; margin:18px auto 0; color:var(--muted); font-size:17px;}
-  .rule{width:72px; height:2px; background:var(--accent); margin:34px auto;}
-  h2{font-size:26px; font-weight:normal; text-align:center; margin:12px 0 6px;}
-  .h2sub{text-align:center; color:var(--muted); margin-bottom:28px; font-size:15px;}
-  .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:18px;}
-  .card{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:22px; display:flex; flex-direction:column;}
-  .card h3{font-size:21px; font-weight:normal; margin-bottom:4px;}
-  .status{font-family:Verdana,sans-serif; font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--accent2); margin-bottom:10px;}
-  .card p{color:var(--muted); font-size:15px; flex:1;}
-  .price{margin-top:16px; font-size:26px; color:var(--text);}
-  .price span{font-size:14px; color:var(--muted);}
-  .price .from{font-size:12px; font-family:Verdana,sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); display:block;}
-  .note{background:var(--panel2); border:1px solid var(--line); border-radius:12px; padding:24px; margin-top:34px; text-align:center;}
-  .note p{color:var(--muted); font-size:16px; max-width:640px; margin:0 auto;}
-  .note strong{color:var(--text); font-weight:normal;}
-  footer{text-align:center; margin-top:44px; color:var(--muted); font-size:14px;}
-  a{color:var(--accent);}
-  .announce{background:var(--panel2); border:1px solid var(--accent); border-radius:12px; padding:24px; margin:28px 0 8px; text-align:center;}
-  .announce h2{margin:0 0 8px;}
-  .announce p{color:var(--muted); font-size:16px; max-width:640px; margin:0 auto 8px;}
-  .lease-btn{display:inline-block; margin-top:14px; padding:10px 18px; background:var(--accent); color:#111; border-radius:8px; font-family:Verdana,sans-serif; font-size:14px; text-decoration:none;}
-  .lease-btn:hover{opacity:.9;}
-  .mail{display:inline-block; margin-top:10px; font-size:18px;}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rhilease.me: phone-made apps by Rhiannon Rossi</title>
+<meta name="description" content="Rhiannon Rossi is a solo builder who makes apps on her phone. Deal Scanner for thrift flippers, plus a lease catalog of her other software.">
+<meta name="theme-color" content="#0d1117">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <div class="mark">Rhileaseme</div>
-    <h1>Software, leased.<br>Never sold.</h1>
-    <div class="tagline">Built by a care partner, for the people the big systems miss.</div>
-    <p class="sub">Every tool below is working software, leased month to month. You get the use of it, the updates, and a builder who answers her own email. Prices are starting points — set by the builder, changeable by the builder.</p>
-  </header>
-
-  <div class="announce">
-    <h2>Rhileaseme is live.</h2>
-    <p>Software, leased — never sold. Seven systems are up with honest statuses and starting lease prices: Halo, Payment Pipeline, and Project Shadow from $12/month; Marina Calculator, Meta Ads Dashboard, and Code Vault from $25/month; Sovereign Engine from $49/month.</p>
-    <p>Built by a care partner, for the people the big systems miss — a mom alone at home, a dad forgetting things, someone you love needing help when you can't be everywhere at once.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/">Rhilease<span>.me</span></a>
+    <nav aria-label="Main"><ul class="nav">
+      <li><a href="/" aria-current="page">Home</a></li>
+      <li><a href="/products/">Products</a></li>
+      <li><a href="/lease/">Lease catalog</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul></nav>
   </div>
+</header>
+<main id="main" class="wrap">
 
-  <div class="rule"></div>
-  <h2>The Lease Catalog</h2>
-  <p class="h2sub">Seven systems. Honest statuses — if it says early build, it means early build.</p>
+<section>
+  <p class="eyebrow">Rhilease.me</p>
+  <h1>Apps built on a phone, by one builder.</h1>
+  <p class="lede">I'm Rhiannon Rossi. I design, code and ship every tool here myself, straight from my phone. Small, honest software for the people the big systems miss.</p>
+  <div class="btns">
+    <a class="btn btn-primary" href="/products/">See products</a>
+    <a class="btn" href="/lease/">Lease catalog</a>
+  </div>
+</section>
 
+<section aria-labelledby="featured">
+  <p class="eyebrow">For sale now</p>
+  <div class="card feature">
+    <img src="/assets/deal-scanner-hero.jpg" alt="Hands holding a phone running Deal Scanner next to thrift finds" width="900" height="705" loading="lazy">
+    <h2 id="featured">Deal Scanner</h2>
+    <p>A phone app for thrift, garage-sale and Marketplace flippers. Log a find, see profit after fees, and copy listing text sized for eBay, Facebook Marketplace, Mercari and 5 more sites. Works offline.</p>
+    <p class="price">$19 <small>one time</small></p>
+    <div class="btns">
+      <a class="btn btn-buy" href="https://square.link/u/NMZ086pT" rel="noopener">Buy Deal Scanner for $19</a>
+      <a class="btn" href="/products/">Details</a>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="projects">
+  <p class="eyebrow">Projects</p>
+  <h2 id="projects">What else I'm building</h2>
+  <p class="muted">Statuses are honest: if it says early build, it means early build. Each one can be leased month to month.</p>
   <div class="grid">
-    <div class="card">
-      <h3>Halo</h3>
-      <div class="status">Early build</div>
-      <p>Personal safety and independence platform — the flagship. 7-layer self-healing architecture, Shadow Watcher diagnostics, wearable direction. Born on memory-care night shifts: keep them who they are, and keep on keeping on.</p>
-      <div class="price"><span class="from">Lease from</span>$12<span> /month</span></div>
-      <a class="lease-btn" href="mailto:Rhiannonsarahrossi@rhilease.me?subject=Lease%20Halo%20%E2%80%94%20%2412%2Fmonth">Email to lease Halo</a>
-    </div>
-
-    <div class="card">
-      <h3>Sovereign Engine</h3>
-      <div class="status">Code + architecture</div>
-      <p>Sovereign 7-layer self-healing architecture with working engine code and an Ed25519 audit trail. The infrastructure everything else can run on.</p>
-      <div class="price"><span class="from">Lease from</span>$49<span> /month</span></div>
-      <a class="lease-btn" href="mailto:Rhiannonsarahrossi@rhilease.me?subject=Lease%20Sovereign%20Engine%20%E2%80%94%20%2449%2Fmonth">Email to lease Sovereign Engine</a>
-    </div>
-
-    <div class="card">
-      <h3>Marina Calculator</h3>
-      <div class="status">Source complete</div>
-      <p>Calculator dashboard for marinas — full source package. The most complete standalone build in the catalog, ready to lease today.</p>
-      <div class="price"><span class="from">Lease from</span>$25<span> /month</span></div>
-      <a class="lease-btn" href="mailto:Rhiannonsarahrossi@rhilease.me?subject=Lease%20Marina%20Calculator%20%E2%80%94%20%2425%2Fmonth">Email to lease Marina Calculator</a>
-    </div>
-
-    <div class="card">
-      <h3>Meta Ads Dashboard</h3>
-      <div class="status">Complete</div>
-      <p>Meta Ads dashboard — authenticated shell, 30-day reporting, campaign / ad-set / ad breakdowns, verified data import. Done and verified.</p>
-      <div class="price"><span class="from">Lease from</span>$25<span> /month</span></div>
-      <a class="lease-btn" href="mailto:Rhiannonsarahrossi@rhilease.me?subject=Lease%20Meta%20Ads%20Dashboard%20%E2%80%94%20%2425%2Fmonth">Email to lease Meta Ads Dashboard</a>
-    </div>
-
-    <div class="card">
-      <h3>Code Vault</h3>
-      <div class="status">Built</div>
-      <p>IP fortress: patent logs covering 5 inventions, chain-of-custody records, module catalog, and an hourly valuation engine. The legal backbone for every patent filing and lease.</p>
-      <div class="price"><span class="from">Lease from</span>$25<span> /month</span></div>
-      <a class="lease-btn" href="mailto:Rhiannonsarahrossi@rhilease.me?subject=Lease%20Code%20Vault%20%E2%80%94%20%2425%2Fmonth">Email to lease Code Vault</a>
-    </div>
-
-    <div class="card">
-      <h3>Payment Pipeline</h3>
-      <div class="status">Built — handshake incomplete</div>
-      <p>Payment pipeline (FastAPI, MongoDB, Stripe/PayPal) with Shadow Watcher, its diagnostic bot. Listed honestly: live processor keys are not connected yet.</p>
-      <div class="price"><span class="from">Lease from</span>$12<span> /month</span></div>
-      <a class="lease-btn" href="mailto:Rhiannonsarahrossi@rhilease.me?subject=Lease%20Payment%20Pipeline%20%E2%80%94%20%2412%2Fmonth">Email to lease Payment Pipeline</a>
-    </div>
-
-    <div class="card">
-      <h3>Project Shadow</h3>
-      <div class="status">Working front end</div>
-      <p>HTML dashboard shell — named for Shadow, the therapy dog who never left her builder's side. Working front end, waiting on a live data source.</p>
-      <div class="price"><span class="from">Lease from</span>$12<span> /month</span></div>
-      <a class="lease-btn" href="mailto:Rhiannonsarahrossi@rhilease.me?subject=Lease%20Project%20Shadow%20%E2%80%94%20%2412%2Fmonth">Email to lease Project Shadow</a>
-    </div>
+    <div class="card"><div class="status">Early build</div><h3>Halo</h3><p>Personal safety and independence platform, the flagship. Born on memory-care night shifts.</p></div>
+    <div class="card"><div class="status">Source complete</div><h3>Marina Calculator</h3><p>Calculator dashboard for marinas, full source package.</p></div>
+    <div class="card"><div class="status">Complete</div><h3>Meta Ads Dashboard</h3><p>30-day reporting with campaign, ad-set and ad breakdowns.</p></div>
+    <div class="card"><div class="status">Code + architecture</div><h3>Sovereign Engine</h3><p>7-layer self-healing architecture with an Ed25519 audit trail.</p></div>
   </div>
-
-  <div class="note">
-    <p><strong>Why leasing?</strong> Software this personal shouldn't be sold off and forgotten. A lease means it stays maintained, it stays hers, and the people using it always have a builder who picks up. One ripple at a time — from surviving to thriving.</p>
-    <a class="mail" href="mailto:Rhiannonsarahrossi@rhilease.me">Rhiannonsarahrossi@rhilease.me</a>
+  <div class="btns"><a class="btn" href="/lease/">See all 7 in the lease catalog</a></div>
+</section>
+</main>
+<footer class="site-foot" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Questions, lease requests or help with a purchase: <a class="nowrap" href="mailto:rossirhiannon321@gmail.com">rossirhiannon321@gmail.com</a>. The builder answers her own email.</p>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/">Home</a><a href="/products/">Products</a><a href="/lease/">Lease catalog</a><a href="mailto:rossirhiannon321@gmail.com">Email</a>
+    </nav>
+    <p class="small">&copy; 2026 Rhilease.me &middot; Rhiannon Rossi</p>
   </div>
-
-  <footer>© 2026 Rhileaseme · Rhiannon Sarah Rossi · rhilease.me</footer>
-</div>
+</footer>
 </body>
 </html>
